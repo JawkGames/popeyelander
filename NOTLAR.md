@@ -1,4 +1,6 @@
-# Popeye Lander v0.01
+# Popeye Lander v0.02
+
+**v0.02** — Logodaki “Lander” sözcüğünün son harfi daha net okunacak şekilde düzeltildi.
 
 Popeye'nin uçan teknesini yeşil çizgiye iki ayağıyla indir. İlk komut uçuşu başlatır. Dönüşü bırakınca açı korunur. Yatay sürati kesmek için ters yöne eğilip kısa itiş ver ve inişten önce tekneyi düzelt. Kayaya, suya, martılara veya dikenli hava aracına temas bir can götürür. Üç canla başlarsın.
 

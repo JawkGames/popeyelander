@@ -10,7 +10,7 @@ export const AD_CONFIG = {
   afterRewardQuiet: 45,
 };
 export const C = {
-  surum: '0.01',
+  surum: '0.02',
   fps: 60,
   lowFPS: 36,
   lives: 3,
